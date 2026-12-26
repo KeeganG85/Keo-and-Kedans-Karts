@@ -1,0 +1,6 @@
+{
+  "name": "Kedan and Keos Karts",
+  "description": "Original browser-based 3D toy-world kart-racing game with Turbo Garage customization, Toybox Speedway, Turbo Gates, power-ups, and Driving School.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
